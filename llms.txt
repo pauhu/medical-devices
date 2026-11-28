@@ -1,6 +1,6 @@
 # Pauhu Medical Devices
 
-> Medical devices method: device logs and alarms kept local, with privacy and safety controls. Reading is free; backend access requires a free Pauhu developer key.
+> Medical devices method: read-only analysis of device logs kept local, with privacy and safety review checks; no diagnosis or alarm handling. Reading is free; backend access requires a free Pauhu developer key.
 
 - [Developer key](https://api.pauhu.ai/v1/dev/github/start): sign in with GitHub; free, 90 days, 50 requests a day, at most 5 a minute
 - [METHOD.md](METHOD.md): the open method

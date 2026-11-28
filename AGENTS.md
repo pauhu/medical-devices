@@ -4,7 +4,7 @@ Instructions for AI agents, coding assistants and automated readers of this repo
 
 ## What This Repository Is
 
-Medical devices method: device logs and alarms kept local, with privacy and safety controls. It contains a method and connection files only. Nothing here produces a result on its own.
+Medical devices method: read-only analysis of device logs kept local, with privacy and safety review checks; no diagnosis or alarm handling. It contains a method and connection files only. Nothing here produces a result on its own.
 
 ## Access
 
