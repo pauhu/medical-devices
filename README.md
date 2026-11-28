@@ -15,6 +15,28 @@ This repository is a base pack: the open method in [METHOD.md](METHOD.md), plus 
 
 [METHOD.md](METHOD.md) is a step-by-step method you can run with your own tools, with checkable acceptance criteria and what each check does and does not prove.
 
+## Utensils
+
+Empty templates and checks for the files the method names. Every check exits 0 on pass and 1 on fail with one reason line. The checks do not decide classification, safety or compliance; a qualified person does.
+
+- `intended-use.md`: intended purpose, signals, alarms, readers, what the device does not do, and the signed regulatory review.
+- `data-fields.tsv`: each stored field with its reason, retention and readers.
+- `outbound.md`: each outbound path with access control, de-identification, reviewer and a dated privacy risk assessment.
+- `alarms.tsv`: each alarm with its owner, acknowledging role and limit source (header only).
+- `bench/`: one bench record per alarm, named by alarm id (`bench/TEMPLATE.md`).
+- `decisions.md`: each human decision point with the person, what they saw and what they chose.
+- `standards.md`: the standards mapping with clauses and the responsible person.
+- `changes.log`: each change with reason, source, test rerun and approver.
+- `checks/check-intended-use.sh`: fails a stated purpose with no readers or no dated regulatory review.
+- `checks/check-data-fields.sh`: fails a stored field with no reason, retention or readers.
+- `checks/check-outbound.sh`: fails an outbound path with a blank control, reviewer or undated assessment.
+- `checks/check-alarms.sh`: fails an alarm with no id, owner or role, or with no limit source that is not proposed.
+- `checks/check-bench.sh`: fails an alarm with no bench record, or a record with no tester or date.
+- `checks/check-decisions.sh`: fails a decision point with no person, view or choice, or a bad date.
+- `checks/check-standards.sh`: fails a standards entry with no clause, responsible person or mapping date.
+- `checks/check-changes-log.sh`: fails a change entry with a blank field or a date not written YYYY-MM-DD.
+- `.github/workflows/checks.yml`: runs every script in `checks/` on push.
+
 ## The Pauhu Menu
 
 This repository is one item on [the Pauhu Menu](https://github.com/pauhu), which lists every Pauhu repository and the developer key terms in one place.
