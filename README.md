@@ -17,7 +17,7 @@ This repository is a base pack: the open method in [METHOD.md](METHOD.md), plus 
 
 ## Utensils
 
-Empty templates and checks for the files the method names. Each check exits 0 when the records it reads are well formed and 1 otherwise. A check proves record format and links, not that the method is complete. The checks do not decide classification, safety or compliance; a qualified person does.
+Empty templates and checks for the files the method names. Each check prints PASS, FAIL or SKIP and exits 1 only on FAIL. SKIP means the record has no entries yet, so nothing was verified; on an empty template a PASS means there was no record to fail, not that the work was done. A check proves record format and links, not that the method is complete, and it never runs a test or reads a served copy. The checks do not decide classification, safety or compliance; a qualified person does.
 
 - `intended-use.md`: intended purpose, signals, alarms, readers, what the device does not do, and the signed regulatory review.
 - `data-fields.tsv`: each stored field with its reason, retention and readers.
